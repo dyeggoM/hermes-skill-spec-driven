@@ -3,12 +3,23 @@
 Hermes skill: write the spec first, then plan, tasks and a convergence check, kept in the repo as
 Markdown and gated by a small stdlib CLI.
 
-Provenance: the idea is GitHub's [Spec Kit](https://github.com/github/spec-kit) (MIT) — a
-constitution per project, a `spec.md` with `FR-###` requirements and Given/When/Then scenarios,
-a plan, tasks and a converge loop. Spec Kit ships a Hermes integration of its own (nine `speckit-*`
-skills installed into `~/.hermes/skills/`); this skill is a smaller, dependency-free take written for
-our tree: no CLI to install, no `.specify/` scripts, per-repo `.spec/<slug>/` artifacts, and a
-deterministic `check` gate.
+## Credits
+
+Standing on work from these projects:
+
+- [github/spec-kit](https://github.com/github/spec-kit) @ `571736d` (MIT) — the idea: a constitution
+  per project, a `spec.md` with `FR-###` requirements, `SC-###` criteria and Given/When/Then
+  acceptance scenarios, `[NEEDS CLARIFICATION]` markers, a plan and tasks, and a converge loop.
+  Spec Kit ships a native Hermes integration (`specify init --integration hermes`, nine `speckit-*`
+  skills under `~/.hermes/skills/`); this skill is a smaller, dependency-free take written for our
+  tree — no CLI to install, no `.specify/` scripts, per-repo `.spec/<slug>/` artifacts, and a
+  deterministic `check` gate. No text copied from the upstream.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — the `SKILL.md` format,
+  frontmatter fields and symlink install convention this skill follows.
+
+## License
+
+MIT — see [`LICENSE`](LICENSE) (Copyright (c) 2026 Juan Diego Morales del Corral).
 
 ## Layout
 
